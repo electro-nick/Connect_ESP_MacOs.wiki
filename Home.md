@@ -2,6 +2,8 @@
 
 Автор: **[Электро Ник](https://www.youtube.com/channel/UCM-XygZwEYf7gJTsNsHrFew)**
 
+![](https://github.com/electro-nick/Connect_ESP_MacOs/blob/master/Images/app.png)
+
 Для начала необходимо объявить и инициализировать класс **[UDP](https://github.com/electro-nick/Connect_ESP_MacOs/blob/master/SketchApp/UDP.swift)** для общения с **ESP**.
 
 Первое что необходимо это объявить переменную класса udp **вне метода func viewDidLoad()**:
