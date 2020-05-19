@@ -1,6 +1,6 @@
-# Welcome to the Connect_ESP_MacOs wiki!
+# Connect_ESP_MacOs
 
-Автор: **[YouTube](https://www.youtube.com/channel/UCM-XygZwEYf7gJTsNsHrFew)**, **[Vk Group](https://vk.com/public_electro_nick)**
+Ссылки: **[YouTube Канал](https://www.youtube.com/channel/UCM-XygZwEYf7gJTsNsHrFew)**, **[Группа ВК](https://vk.com/public_electro_nick)**, **[Сайт с проектами](http://electro-nick.ru)**
 
 ![](https://github.com/electro-nick/Connect_ESP_MacOs/blob/master/Images/app.png)
 
@@ -46,3 +46,4 @@ _Айпи мы прописывали в arduino IDE. Он статичен._
 * `self.udp?.send(key: "getPowerState", value: "", onError: { err in print(err) })`
 
 Далее ловим ответ в конструкторе и меняем состояние вьюхи. [Смотреть пример](https://github.com/electro-nick/Connect_ESP_MacOs/blob/master/SketchApp/ViewController.swift). 25 строка!
+
