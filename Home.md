@@ -1,6 +1,6 @@
 # Welcome to the Connect_ESP_MacOs wiki!
 
-# Hfphf,jnfyj 
+Автор: **[Электро Ник](https://www.youtube.com/channel/UCM-XygZwEYf7gJTsNsHrFew)**
 
 Для начала необходимо объявить и инициализировать класс **[UDP](https://github.com/electro-nick/Connect_ESP_MacOs/blob/master/SketchApp/UDP.swift)** для общения с **ESP**.
 
